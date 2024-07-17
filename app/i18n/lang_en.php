@@ -25,6 +25,8 @@
 <a code="authentificationparldap"> LDAP authentication </a>
 <a code="textldapcourccircuite"> To enable authentication in a development environment, LDAP authentication control is bypassed </a>
 <a code="attentionwarning"> Warning </a>
+<a code="plusieurspersoonesmemeidentifiantdanssilose"> Several people have the same identifier in the SILOSE application </a>
+<a code="loginoumotdepasseincorrect"> Incorrect login or password </a>
 <a code="">  </a>
 <a code="">  </a>
 <a code="">  </a>

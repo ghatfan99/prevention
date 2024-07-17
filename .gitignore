@@ -48,14 +48,14 @@ Vagrantfile
 #-------------------------
 # PUBLIC
 # ------------------------
- public/.htaccess
- public/phpCAS.log
+public/.htaccess
+public/phpCAS.log
 
 #-------------------------
 # APP
 # ------------------------
- app/Config/App.php
- app/Config/Database.php
+app/Config/App.php
+app/Config/Database.php
 
 #--------------------------
 # certificats

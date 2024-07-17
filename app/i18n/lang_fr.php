@@ -25,8 +25,8 @@
 <a code="authentificationparldap"> Authentification par LDAP </a>
 <a code="textldapcourccircuite"> Pour permettre l'authentification en environnement de développement, le contrôle de l'authentification par LDAP est courcircuité </a>
 <a code="attentionwarning"> Attention </a>
-<a code="">  </a>
-<a code="">  </a>
+<a code="plusieurspersoonesmemeidentifiantdanssilose"> Plusieurs personnes ont le même identifiant dans l'application SILOSE </a>
+<a code="loginoumotdepasseincorrect"> Login ou mot de passe incorrect </a>
 <a code="">  </a>
 <a code="">  </a>
 <a code="">  </a>
