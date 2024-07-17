@@ -65,7 +65,10 @@ class Autoload extends AutoloadConfig
      *
      * @var array<string, string>
      */
-    public $classmap = [];
+    public $classmap = [
+        //'phpCAS'   => ROOTPATH . 'app'.DIRECTORY_SEPARATOR.'Libraries'.DIRECTORY_SEPARATOR.'vendor'.DIRECTORY_SEPARATOR.'apereo'.DIRECTORY_SEPARATOR.'phpcas'.DIRECTORY_SEPARATOR.'source'.DIRECTORY_SEPARATOR.'CAS.php',
+        'TCPDF'   => APPPATH . 'Libraries' . DIRECTORY_SEPARATOR . 'TCPDF' . DIRECTORY_SEPARATOR . 'tcpdf.php',
+    ];
 
     /**
      * -------------------------------------------------------------------

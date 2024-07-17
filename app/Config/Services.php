@@ -29,4 +29,16 @@ class Services extends BaseService
      *     return new \CodeIgniter\Example();
      * }
      */
+
+    public static function checkCasAuthentication()
+    {
+        $app = new App();
+        return $app->cas_start;
+    }
+
+    public static function checkLdapAuthentication()
+    {
+        $app = new App();
+        return $app->ldap_start;
+    }
 }

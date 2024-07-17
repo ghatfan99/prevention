@@ -32,6 +32,7 @@ class Database extends Config
         'username'     => '',
         'password'     => '',
         'database'     => '',
+        'schema'       => '', //add by TCHAS
         'DBDriver'     => 'MySQLi',
         'DBPrefix'     => '',
         'pConnect'     => false,
