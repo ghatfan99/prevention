@@ -1,0 +1,52 @@
+Déconnexion des utilisateurs de la base prevention_db...
+ pg_terminate_backend 
+----------------------
+(0 ligne)
+
+Suppression de la base prevention_db...
+DROP DATABASE
+Nettoyage des objets liés au rôle prevention_user...
+REASSIGN OWNED
+DROP OWNED
+Suppression du rôle prevention_user...
+DROP ROLE
+Création du rôle prevention_user...
+CREATE ROLE
+Création de la base prevention_db
+CREATE DATABASE
+Création du schéma prevention...
+CREATE SCHEMA
+Exécution du script create_db.sql...
+DROP SCHEMA
+CREATE SCHEMA
+SET
+ALTER DEFAULT PRIVILEGES
+GRANT
+CREATE EXTENSION
+CREATE TABLE
+CREATE INDEX
+CREATE INDEX
+CREATE TABLE
+CREATE TABLE
+CREATE INDEX
+CREATE TABLE
+CREATE INDEX
+CREATE TABLE
+CREATE INDEX
+CREATE INDEX
+CREATE TABLE
+CREATE INDEX
+CREATE INDEX
+INSERT 0 1
+INSERT 0 1
+psql:create_db.sql:178: ATTENTION:  aucune transaction en cours
+COMMIT
+Configuration des privilèges et du search_path pour prevention_user...
+GRANT
+GRANT
+ALTER ROLE
+----------------------------------------------------
+Succès : Base de données recréée et configurée.
+Utilisateur : prevention_user | Base : prevention_db | Schéma : prevention
+Log disponible dans db_setup_20260305_112202.log
+----------------------------------------------------

@@ -22,3 +22,13 @@ $routes->addRedirect('home/authentication', 'home_authentication');
 $routes->match(['get', 'post'], 'home', 'Home::index', ['as' => 'home_index']);
 $routes->get($referer.'home/logout', 'Home::logout', ['as' => 'home_logout']);
 
+/**
+ *
+ * $routes->get('/dev/login', 'DevAuthController::loginForm');
+ * $routes->post('/dev/login', 'DevAuthController::login');
+ * $routes->get('/dev/logout', 'DevAuthController::logout');
+ *
+ * $routes->get('/', 'HomeController::index', ['filter' => 'devauth']);
+ * $routes->get('/qcm', 'QcmController::index', ['filter' => 'devauth']);
+ * $routes->post('/qcm/submit', 'QcmController::submit', ['filter' => 'devauth']);
+ */
